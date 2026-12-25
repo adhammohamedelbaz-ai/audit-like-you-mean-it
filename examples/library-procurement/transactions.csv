@@ -1,0 +1,10 @@
+row_id,order_id,line,revision,status,item,qty,uom,unit_price,line_value,currency,request_date,recorded_approval_date,site_delivery_date,erp_grn_date
+R01,L100,1,0,current,label printer,1,each,960,960,DEMO,2027-01-04,2027-01-05,2027-01-06,2027-01-07
+R02,L100,1,0,current,label printer,1,each,960,960,DEMO,2027-01-04,2027-01-05,2027-01-06,2027-01-07
+R03,L101,1,0,current,office paper,12,box,20,240,DEMO,2027-01-06,2027-01-09,2027-01-08,2027-01-10
+R04,L102,1,0,superseded,toner,4,each,50,200,DEMO,2027-01-05,2027-01-06,,
+R05,L102,1,1,current,toner,6,each,50,300,DEMO,2027-01-05,2027-01-12,2027-01-11,2027-01-13
+R06,L103,1,0,current,cleaning wipes,3,case,40,120,DEMO,2027-01-07,2027-01-08,2027-01-10,2027-01-11
+R07,L104,1,0,cancelled,storage bin,10,each,40,400,DEMO,2027-01-07,,,
+R08,L105,1,0,current,desk lamp,3,each,50,150,DEMO,2027-01-09,,,2027-01-10
+R09,L106,1,0,current,book stand,6,each,30,180,DEMO,2027-01-10,2027-01-11,2027-01-12,2027-01-12
